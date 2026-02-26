@@ -15,3 +15,6 @@ Static landing page built with HTML, CSS, and JavaScript. No build step or depen
   - `python -m http.server` (Python), then open http://localhost:8000
 
 Styles, scripts, and images are in the `assets/` folder.
+
+**Option 3 - Netlify**
+- Click on https://payretailerslp.netlify.app/
